@@ -4,5 +4,4 @@ venv/
 *.pyc
 uploads/
 *.pt
-*.joblib
 *.bin
